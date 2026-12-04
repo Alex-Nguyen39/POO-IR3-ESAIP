@@ -15,7 +15,6 @@ public class Message {
 		this.date = date;
 	}
 	
-	//Getters 
 	public Utilisateur getExpediteur() {
 		return expediteur;
 	}

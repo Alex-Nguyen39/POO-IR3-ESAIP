@@ -100,7 +100,6 @@ public class Utilisateur {
 	}
 
 
-	// Getters
 
 		public String getPseudo() {
 			return pseudo;
