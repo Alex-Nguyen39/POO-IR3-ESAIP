@@ -1,0 +1,202 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="appRencontre" name="Diagramme de classes">
+    <mxGraphModel dx="1241" dy="635" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="U" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="Utilisateur" vertex="1">
+          <mxGeometry height="714" width="440" x="40" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="U_a0" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="- pseudo : String" vertex="1">
+          <mxGeometry height="26" width="440" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="U_a1" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="- age : int" vertex="1">
+          <mxGeometry height="26" width="440" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="U_a2" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="- ville : String" vertex="1">
+          <mxGeometry height="26" width="440" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="U_a3" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="- centreInteret : List&lt;String&gt;" vertex="1">
+          <mxGeometry height="26" width="440" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="U_a4" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="- estVerifie : boolean = false" vertex="1">
+          <mxGeometry height="26" width="440" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="U_a5" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="- likes : List&lt;Utilisateur&gt;" vertex="1">
+          <mxGeometry height="26" width="440" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="iL3WHsBf7S_UmA6FfU7p-1" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="-matchs : List&lt;Utilisateur&gt;" vertex="1">
+          <mxGeometry height="26" width="440" y="186" as="geometry" />
+        </mxCell>
+        <mxCell id="U_a7" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="- messages : List&lt;Message&gt;" vertex="1">
+          <mxGeometry height="26" width="440" y="212" as="geometry" />
+        </mxCell>
+        <mxCell id="U_l" parent="U" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="440" y="238" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m0" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ Utilisateur(pseudo : String, age : int, ville : String)" vertex="1">
+          <mxGeometry height="26" width="440" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m1" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ envoieMessage(dest : Utilisateur, texte : String, date : Date) : Message" vertex="1">
+          <mxGeometry height="26" width="440" y="272" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m2" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ liker(u : Utilisateur) : void" vertex="1">
+          <mxGeometry height="26" width="440" y="298" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m3" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ ajouterCentreInteret(interet : String) : void" vertex="1">
+          <mxGeometry height="26" width="440" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m4" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ verifier() : void" vertex="1">
+          <mxGeometry height="26" width="440" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m5" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ verification() : boolean" vertex="1">
+          <mxGeometry height="26" width="440" y="376" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m6" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ aLike(u : Utilisateur) : boolean" vertex="1">
+          <mxGeometry height="26" width="440" y="402" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m7" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ estMatchAvec(u : Utilisateur) : boolean" vertex="1">
+          <mxGeometry height="26" width="440" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m8" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ afficherMatchs() : void" vertex="1">
+          <mxGeometry height="26" width="440" y="454" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m16" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ tchater(dest : Utilisateur, texte : String, date : Date) : void" vertex="1">
+          <mxGeometry height="26" width="440" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m17" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ afficherConversation(autre : Utilisateur) : void" vertex="1">
+          <mxGeometry height="26" width="440" y="506" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m10" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ getPseudo() : String" vertex="1">
+          <mxGeometry height="26" width="440" y="532" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m11" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ getAge() : int" vertex="1">
+          <mxGeometry height="26" width="440" y="558" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m12" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ getVille() : String" vertex="1">
+          <mxGeometry height="26" width="440" y="584" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m13" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ getCentreInteret() : List&lt;String&gt;" vertex="1">
+          <mxGeometry height="26" width="440" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m14" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ getLikes() : List&lt;Utilisateur&gt;" vertex="1">
+          <mxGeometry height="26" width="440" y="636" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m15" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ getMatch() : List&lt;Utilisateur&gt;" vertex="1">
+          <mxGeometry height="26" width="440" y="662" as="geometry" />
+        </mxCell>
+        <mxCell id="U_m18" parent="U" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ getMessages() : List&lt;Message&gt;" vertex="1">
+          <mxGeometry height="26" width="440" y="688" as="geometry" />
+        </mxCell>
+        <mxCell id="M" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;" value="Message" vertex="1">
+          <mxGeometry height="272" width="340" x="680" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="M_a0" parent="M" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="- expediteur : Utilisateur" vertex="1">
+          <mxGeometry height="26" width="340" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="M_a1" parent="M" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="- destinateur : Utilisateur" vertex="1">
+          <mxGeometry height="26" width="340" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="M_a2" parent="M" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="- texte : String" vertex="1">
+          <mxGeometry height="26" width="340" y="82" as="geometry" />
+        </mxCell>
+        <mxCell id="M_a3" parent="M" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="- date : Date" vertex="1">
+          <mxGeometry height="26" width="340" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="M_l" parent="M" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="8" width="340" y="134" as="geometry" />
+        </mxCell>
+        <mxCell id="M_m0" parent="M" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ Message(exp : Utilisateur, dest : Utilisateur, texte : String, date : Date)" vertex="1">
+          <mxGeometry height="26" width="340" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="M_m1" parent="M" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ getExpediteur() : Utilisateur" vertex="1">
+          <mxGeometry height="26" width="340" y="168" as="geometry" />
+        </mxCell>
+        <mxCell id="M_m2" parent="M" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ getDestinateur() : Utilisateur" vertex="1">
+          <mxGeometry height="26" width="340" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="M_m3" parent="M" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ getTexte() : String" vertex="1">
+          <mxGeometry height="26" width="340" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="M_m4" parent="M" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ getDate() : Date" vertex="1">
+          <mxGeometry height="26" width="340" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="E1" edge="1" parent="1" source="U" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;fontSize=12;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="U" value="likes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="150" y="110" />
+              <mxPoint x="370" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E1_s" connectable="0" parent="E1" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=12;" value="*" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="6" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E1_t" connectable="0" parent="E1" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=12;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="-6" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E2" edge="1" parent="1" source="U" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;fontSize=12;exitX=1;exitY=0.15;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;" target="M" value="Envoie">
+          <mxGeometry relative="1" x="0.4429" y="5" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E2_s" connectable="0" parent="E2" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=12;" value="1  expediteur" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="6" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E2_t" connectable="0" parent="E2" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=12;" value="*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="-6" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E3" edge="1" parent="1" source="U" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;fontSize=12;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="M" value="Reçoit">
+          <mxGeometry relative="1" x="0.0018" as="geometry">
+            <Array as="points">
+              <mxPoint x="580" y="517" />
+              <mxPoint x="850" y="517" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E3_s" connectable="0" parent="E3" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=12;" value="1  destinateur" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="6" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E3_t" connectable="0" parent="E3" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=12;" value="*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="-6" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E4" edge="1" parent="1" source="U" style="endArrow=open;endFill=0;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;fontSize=12;exitX=0.1;exitY=0;exitDx=0;exitDy=0;entryX=0.9;entryY=0;entryDx=0;entryDy=0;" target="U" value="matchs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="84" y="85" />
+              <mxPoint x="436" y="85" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E4_s" connectable="0" parent="E4" style="edgeLabel;resizable=0;html=1;align=left;verticalAlign=bottom;fontSize=12;" value="*" vertex="1">
+          <mxGeometry relative="1" x="-1" as="geometry">
+            <mxPoint x="6" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="E4_t" connectable="0" parent="E4" style="edgeLabel;resizable=0;html=1;align=right;verticalAlign=bottom;fontSize=12;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="-6" y="-2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;" value="App de rencontre - Diagramme de classes UML" vertex="1">
+          <mxGeometry height="30" width="600" x="40" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="N" parent="1" style="text;html=1;fontSize=14;align=left;verticalAlign=middle;" value="NGUYEN Alex / MINIERE Mathias" vertex="1">
+          <mxGeometry height="24" width="600" x="40" y="46" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
