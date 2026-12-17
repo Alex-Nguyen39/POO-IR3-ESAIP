@@ -18,11 +18,11 @@ public class AppMain {
 		
 		Date aujourdhui = new Date();
 		
-		u1.tchater(u2, "Salut U2 !", aujourdhui);
-		u2.tchater(u1, "Salut U1, ca va ?", aujourdhui);
-		u1.tchater(u2, "Oui et toi ?", aujourdhui);
+		u1.envoieMessage(u2, "Salut U2 !", aujourdhui);
+		u2.envoieMessage(u1, "Salut U1, ca va ?", aujourdhui);
+		u1.envoieMessage(u2, "Oui et toi ?", aujourdhui);
 
-		u1.tchater(u3, "Coucou U3", aujourdhui);
+		u1.envoieMessage(u3, "Coucou U3", aujourdhui);
 
 		u1.afficherConversation(u2);
 		u2.afficherConversation(u1);
