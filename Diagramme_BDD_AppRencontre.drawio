@@ -1,0 +1,85 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="apprencontreBdd" name="Diagramme BDD">
+    <mxGraphModel dx="1585" dy="863" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1240" pageHeight="840" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="T2" parent="1" style="text;html=1;fontSize=20;fontStyle=1;align=left;verticalAlign=middle;whiteSpace=wrap;" value="App de rencontre - Modèle de la base de données" vertex="1">
+          <mxGeometry height="30" width="700" x="40" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="N2" parent="1" style="text;html=1;fontSize=14;align=left;verticalAlign=middle;whiteSpace=wrap;" value="Base MySQL / MariaDB : apprencontre_bdd · NGUYEN Alex / MINIERE Mathias" vertex="1">
+          <mxGeometry height="24" width="700" x="40" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="TU" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;align=center;" value="utilisateur" vertex="1">
+          <mxGeometry height="142" width="320" x="440" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="TU_0" parent="TU" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;spacingLeft=8;html=1;fontStyle=5;" value="&lt;b&gt;PK&lt;/b&gt;&amp;nbsp;&amp;nbsp;pseudo : VARCHAR(50)" vertex="1">
+          <mxGeometry height="28" width="320" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TU_1" parent="TU" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;spacingLeft=8;html=1;" value="&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;age : INT NOT NULL" vertex="1">
+          <mxGeometry height="28" width="320" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="TU_2" parent="TU" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;spacingLeft=8;html=1;" value="&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;ville : VARCHAR(50) NOT NULL" vertex="1">
+          <mxGeometry height="28" width="320" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="TU_3" parent="TU" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;spacingLeft=8;html=1;" value="&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;est_verifie : BOOLEAN DEFAULT FALSE" vertex="1">
+          <mxGeometry height="28" width="320" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="TC" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14;align=center;" value="centre_interet" vertex="1">
+          <mxGeometry height="114" width="300" x="40" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="TC_0" parent="TC" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;spacingLeft=8;html=1;fontStyle=5;" value="&lt;b&gt;PK&lt;/b&gt;&amp;nbsp;&amp;nbsp;id : INT AUTO_INCREMENT" vertex="1">
+          <mxGeometry height="28" width="300" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TC_1" parent="TC" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;spacingLeft=8;html=1;" value="&lt;b&gt;FK&lt;/b&gt;&amp;nbsp;&amp;nbsp;pseudo : VARCHAR(50)" vertex="1">
+          <mxGeometry height="28" width="300" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="TC_2" parent="TC" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;spacingLeft=8;html=1;" value="&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;interet : VARCHAR(50) NOT NULL" vertex="1">
+          <mxGeometry height="28" width="300" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="TA" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14;align=center;" value="aime" vertex="1">
+          <mxGeometry height="86" width="320" x="880" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="TA_0" parent="TA" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;spacingLeft=8;html=1;fontStyle=5;" value="&lt;b&gt;PK, FK&lt;/b&gt;&amp;nbsp;&amp;nbsp;pseudo : VARCHAR(50)" vertex="1">
+          <mxGeometry height="28" width="320" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TA_1" parent="TA" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;spacingLeft=8;html=1;fontStyle=5;" value="&lt;b&gt;PK, FK&lt;/b&gt;&amp;nbsp;&amp;nbsp;pseudo_aime : VARCHAR(50)" vertex="1">
+          <mxGeometry height="28" width="320" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="TM" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14;align=center;" value="message" vertex="1">
+          <mxGeometry height="170" width="320" x="880" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="TM_0" parent="TM" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;spacingLeft=8;html=1;fontStyle=5;" value="&lt;b&gt;PK&lt;/b&gt;&amp;nbsp;&amp;nbsp;id : INT AUTO_INCREMENT" vertex="1">
+          <mxGeometry height="28" width="320" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TM_1" parent="TM" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;spacingLeft=8;html=1;" value="&lt;b&gt;FK&lt;/b&gt;&amp;nbsp;&amp;nbsp;expediteur : VARCHAR(50)" vertex="1">
+          <mxGeometry height="28" width="320" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="TM_2" parent="TM" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;spacingLeft=8;html=1;" value="&lt;b&gt;FK&lt;/b&gt;&amp;nbsp;&amp;nbsp;destinataire : VARCHAR(50)" vertex="1">
+          <mxGeometry height="28" width="320" y="86" as="geometry" />
+        </mxCell>
+        <mxCell id="TM_3" parent="TM" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;spacingLeft=8;html=1;" value="&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;texte : VARCHAR(500) NOT NULL" vertex="1">
+          <mxGeometry height="28" width="320" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="TM_4" parent="TM" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;spacingLeft=8;html=1;" value="&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;date_envoi : DATETIME NOT NULL" vertex="1">
+          <mxGeometry height="28" width="320" y="142" as="geometry" />
+        </mxCell>
+        <mxCell id="R_ci" edge="1" parent="1" source="TU_0" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;" target="TC_1" value="possède">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R_a1" edge="1" parent="1" source="TU_0" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;" target="TA_0" value="like">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R_a2" edge="1" parent="1" source="TU_0" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;" target="TA_1" value="est liké">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R_m1" edge="1" parent="1" source="TU_0" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;" target="TM_1" value="envoie">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R_m2" edge="1" parent="1" source="TU_0" style="edgeStyle=entityRelationEdgeStyle;fontSize=11;html=1;endArrow=ERzeroToMany;startArrow=ERmandOne;endFill=0;startFill=0;rounded=0;" target="TM_2" value="reçoit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

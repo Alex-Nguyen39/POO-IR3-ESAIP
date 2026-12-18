@@ -1,6 +1,9 @@
 package appRencontre;
 import java.util.Date;
 
+import appRencontre.model.Message;
+import appRencontre.model.Utilisateur;
+
 public class AppMain {
 
 	public static void main(String[] args) {
@@ -13,8 +16,8 @@ public class AppMain {
 		
 		u1.liker(u3);
 
-		u1.afficherMatchs();
-		u3.afficherMatchs();
+		afficherMatchs(u1);
+		afficherMatchs(u3);
 		
 		Date aujourdhui = new Date();
 		
@@ -24,9 +27,35 @@ public class AppMain {
 
 		u1.envoieMessage(u3, "Coucou U3", aujourdhui);
 
-		u1.afficherConversation(u2);
-		u2.afficherConversation(u1);
-		u1.afficherConversation(u3);
+		afficherConversation(u1, u2);
+		afficherConversation(u2, u1);
+		afficherConversation(u1, u3);
 		
+	}
+	
+	public static void afficherMatchs(Utilisateur utilisateur) {
+		System.out.println("Matchs de " + utilisateur.getPseudo()+ " :");
+		int compteur = 0;
+		for (Utilisateur u : utilisateur.getUtilisateursMatches()) {
+			System.out.println("  - " + u.getPseudo());
+			compteur++;
+		}
+		if (compteur == 0) {
+			System.out.println("  aucun match pour le moment");
+		}
+	}
+
+	public static void afficherConversation(Utilisateur utilisateur, Utilisateur autre) {
+		System.out.println("\n--- Conversation entre " + utilisateur.getPseudo() + " et " + autre.getPseudo() + " ---");
+		int compteur = 0;
+		for (Message m : utilisateur.getMessages()) {
+			if (m.getExpediteur() == autre || m.getDestinateur() == autre) {
+				System.out.println(m.getExpediteur().getPseudo() + " : " + m.getTexte());
+				compteur++;
+			}
+		}
+		if (compteur == 0) {
+			System.out.println("(aucun message)");
+		}
 	}
 }

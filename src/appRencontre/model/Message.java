@@ -1,4 +1,4 @@
-package appRencontre;
+package appRencontre.model;
 
 import java.util.Date;
 

@@ -5,6 +5,8 @@ import static org.junit.jupiter.api.Assertions.*;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
+import appRencontre.model.Utilisateur;
+
 class UtilisateurTest {
 	
 	private Utilisateur u1;
@@ -20,9 +22,7 @@ class UtilisateurTest {
 	void testEstMatchAvec() {
 		u1.liker(u2);
 		u2.liker(u1);
-		
-		System.out.println(u1.getLikes());
-		
+				
 		assertTrue(u1.estMatchAvec(u2));
 	}
 	
@@ -37,12 +37,12 @@ class UtilisateurTest {
 	void testALike() {
 		u1.liker(u2);
 		
-		assertTrue(u1.aLike(u2));
+		assertTrue(u1.aDejaLike(u2));
 	}
 	
 	@Test
 	void testAPasLike() {		
-		assertFalse(u1.aLike(u2));
+		assertFalse(u1.aDejaLike(u2));
 	}
 
 }
